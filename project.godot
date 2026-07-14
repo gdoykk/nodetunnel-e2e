@@ -1,0 +1,24 @@
+; Engine configuration file.
+; NodeTunnel E2E test project (headless).
+
+config_version=5
+
+[application]
+
+config/name="NodeTunnel E2E Test"
+config/features=PackedStringArray("4.5")
+run/main_scene="res://test_runner.tscn"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/nodetunnel/plugin.cfg")
+
+[network]
+
+limits/debugger/max_chars_per_second=2097152
+limits/debugger/max_queued_messages=2048
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
